@@ -138,6 +138,7 @@ cyber-boyfriend/
     ├── wardrobe.md         # 衣橱库：每型 10 套打底，帅的标准
     ├── features.md         # 功能灵感库：乙游验证的陪伴系统
     ├── home.md             # 他的家：装修风格与家具摆放玩法
+    ├── integration.md      # 融合：聊天是前台，空间是后台
     └── free-route.md       # 免费生图/语音/备份路线
 ```
 
