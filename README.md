@@ -135,6 +135,7 @@ cyber-boyfriend/
     ├── spaces.md           # 八个空间的数据字段与联动规则
     ├── wardrobe.md         # 衣橱库：每型 10 套打底，帅的标准
     ├── features.md         # 功能灵感库：乙游验证的陪伴系统
+    ├── home.md             # 他的家：装修风格与家具摆放玩法
     └── free-route.md       # 免费生图/语音/备份路线
 ```
 
