@@ -132,7 +132,9 @@ cyber-boyfriend/
 ├── assets/                 # 五型示范肖像（AI 生成，虚构人物）
 └── references/
     ├── personas.md         # 五型完整人设卡
-    ├── spaces.md           # 七个空间的数据字段与联动规则
+    ├── spaces.md           # 八个空间的数据字段与联动规则
+    ├── wardrobe.md         # 衣橱库：每型 10 套打底，帅的标准
+    ├── features.md         # 功能灵感库：乙游验证的陪伴系统
     └── free-route.md       # 免费生图/语音/备份路线
 ```
 
