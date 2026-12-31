@@ -2,6 +2,8 @@
 
 ### Five personalities. One AI boyfriend. Your story to write.
 
+[English README](README.en.md) · 中文版
+
 > 给你的 Muse 装一个有名字、有脸、有声音、会主动找你的男朋友。
 > 不是把「赛博女友」换个性别——这是从零为女性用户设计的一套陪伴系统。
 
