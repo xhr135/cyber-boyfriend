@@ -9,7 +9,8 @@
    少于 10 套不算部署完成。
 2. **帅的标准**：合身、干净、有质感、和他的气质对位。
    禁：脏旧感、精神小伙感、油腻精英感、logo 堆砌、紧身裤豆豆鞋。
-   生图后按这个标准挑，弱图重生，不凑合（免费生图就生到满意）。
+   生图后按这个标准挑，弱图重生，不凑合；每天的批次有上限，
+   到了就第二天接着生（见 free-route.md）。
 3. **轮换**：同一套一周内不重复穿；面板「今日穿着」每天从衣橱选，
    选的理由要说得出（天气、场合、她夸过）。
 4. **她夸过置顶**：她明确夸过的套装进「她夸过」分类，
@@ -23,8 +24,9 @@
 
 `{personas.md 里的外貌 prompt}, wearing {套装英文描述}, {场景}, candid lifestyle photo, clean and handsome, photorealistic`
 
-生成后裁底部 10% 去水印（免费模型常见），预览图存衣橱，
-自拍进相册并关联套装名。
+保留右下角水印；构图时让主体和文字避开右下角区域，
+水印不得裁剪、遮挡或涂抹（原因见 free-route.md）。
+预览图存衣橱，自拍进相册并关联套装名。
 
 ## Elliot · 温柔学长（干净书卷气）
 
@@ -100,6 +102,7 @@
 | 居家 | 灰 T+运动裤+抱枕 | grey t-shirt, sweatpants, sofa cushion |
 | 篮球场 | 白 T+运动短裤 | white t-shirt, basketball court sunset |
 | 江边 | 黑卫衣+江边黄昏 | black hoodie, riverside dusk |
+| 正式 | 黑西装+白衬衫，不打领带 | black suit, open-collar white shirt, no tie, wedding guest |
 
 
 ## 首饰与配饰（大牌感，不带商标）
